@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  app:
+    image: node:20-alpine
+    container_name: node_bind_app
+    working_dir: /app
+    volumes:
+      - ./:/app
+    command: npm start
+    ports:
+      - "3000:3000"
+      
